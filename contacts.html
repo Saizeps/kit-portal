@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кафедра КІТ — Контакти</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- jQueryUI -->
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <!-- Власні стилі -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Шапка сайту -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo-link">
+                    <svg width="52" height="52" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="64" height="64" rx="12" fill="#ffc741"/>
+                        <path d="M16 22L28 32L16 42" stroke="#003366" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <line x1="34" y1="42" x2="48" y2="42" stroke="#003366" stroke-width="5" stroke-linecap="round"/>
+                    </svg>
+                    <div class="logo-text">
+                        <h1>Кафедра КІТ</h1>
+                        <p>Полтавська політехніка імені Юрія Кондратюка</p>
+                    </div>
+                </a>
+
+                <button class="menu-btn" aria-label="Меню">&#9776;</button>
+
+                <ul class="nav-menu">
+                    <button class="close-btn" aria-label="Закрити">&times;</button>
+                    <li><a href="about.html">Про сайт</a></li>
+                    <li><a href="gallery.html">Галерея картинок</a></li>
+                    <li><a href="news.html">Новини</a></li>
+                    <li><a href="contacts.html" class="active">Контакти</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основний контент -->
+    <main class="container my-4">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Головна</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Контакти</li>
+            </ol>
+        </nav>
+
+        <h2 class="fw-bold mb-4" style="color: #003366;">Контактна інформація</h2>
+
+        <div class="row g-4">
+            <!-- Контактні дані -->
+            <div class="col-md-5">
+                <div class="bg-white p-4 rounded shadow-sm h-100">
+                    <h4 class="fw-bold mb-3" style="color: #003366;">Кафедра комп’ютерних інформаційних технологій</h4>
+                    <p><strong>Університет:</strong> Національний університет «Полтавська політехніка імені Юрія Кондратюка»</p>
+                    <p><strong>Інститут:</strong> ННІ інформаційних технологій та робототехніки</p>
+                    <p><strong>Адреса:</strong> 36011, м. Полтава, просп. Віталія Грицаєнка, 24, центральний корпус</p>
+                    <p><strong>Телефон:</strong> +38 (0532) 56-16-04</p>
+                    <p><strong>E-mail:</strong> kit@nupp.edu.ua</p>
+                    <p class="mb-0"><strong>Графік роботи:</strong> Пн–Пт, 08:30 – 17:00</p>
+                </div>
+            </div>
+
+            <!-- Карта Google -->
+            <div class="col-md-7">
+                <div class="bg-white p-2 rounded shadow-sm h-100">
+                    <iframe
+                        src="https://www.google.com/maps?q=%D0%9D%D0%B0%D1%86%D1%96%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9+%D1%83%D0%BD%D1%96%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%9F%D0%BE%D0%BB%D1%82%D0%B0%D0%B2%D1%81%D1%8C%D0%BA%D0%B0+%D0%BF%D0%BE%D0%BB%D1%96%D1%82%D0%B5%D1%85%D0%BD%D1%96%D0%BA%D0%B0+%D1%96%D0%BC%D0%B5%D0%BD%D1%96+%D0%AE%D1%80%D1%96%D1%8F+%D0%9A%D0%BE%D0%BD%D0%B4%D1%80%D0%B0%D1%82%D1%8E%D0%BA%D0%B0&output=embed"
+                        width="100%"
+                        height="380"
+                        style="border:0; border-radius: 6px;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Підвал сайту -->
+    <footer>
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-md-4">
+                    <h5>Кафедра КІТ</h5>
+                    <p class="small">Національний університет «Полтавська політехніка імені Юрія Кондратюка». Інформаційний портал кафедри комп’ютерних інформаційних технологій.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Розділи порталу</h5>
+                    <a href="index.html">Головна сторінка</a>
+                    <a href="about.html">Про сайт</a>
+                    <a href="gallery.html">Галерея картинок</a>
+                    <a href="news.html">Новини</a>
+                    <a href="contacts.html">Контакти</a>
+                </div>
+                <div class="col-md-4">
+                    <h5>Контакти</h5>
+                    <p class="small mb-1">36011, м. Полтава, просп. Віталія Грицаєнка, 24</p>
+                    <p class="small mb-1">Телефон: +38 (0532) 56-16-04</p>
+                    <p class="small mb-0">E-mail: kit@nupp.edu.ua</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Кафедра КІТ — Полтавська політехніка. Виконав: студент групи Д3ТН Горбенко А.О.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

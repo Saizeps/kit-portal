@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кафедра КІТ — Новини</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo-link">
+                    <svg width="52" height="52" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="64" height="64" rx="12" fill="#ffc741"/>
+                        <path d="M16 22L28 32L16 42" stroke="#003366" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <line x1="34" y1="42" x2="48" y2="42" stroke="#003366" stroke-width="5" stroke-linecap="round"/>
+                    </svg>
+                    <div class="logo-text">
+                        <h1>Кафедра КІТ</h1>
+                        <p>Полтавська політехніка імені Юрія Кондратюка</p>
+                    </div>
+                </a>
+
+                <button class="menu-btn" aria-label="Меню">&#9776;</button>
+
+                <ul class="nav-menu">
+                    <button class="close-btn" aria-label="Закрити">&times;</button>
+                    <li><a href="about.html">Про сайт</a></li>
+                    <li><a href="gallery.html">Галерея картинок</a></li>
+                    <li><a href="news.html" class="active">Новини</a></li>
+                    <li><a href="contacts.html">Контакти</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main class="container my-4">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Головна</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Новини</li>
+            </ol>
+        </nav>
+
+        <div class="row align-items-center mb-3">
+            <div class="col-md-6">
+                <h2 class="fw-bold mb-2 mb-md-0" style="color: #003366;">Усі новини кафедри</h2>
+            </div>
+            <div class="col-md-6">
+                <input type="text" id="searchInput" class="form-control" placeholder="Пошук новин за ключовим словом...">
+            </div>
+        </div>
+
+        <div class="news-grid" id="newsList">
+            <article class="news-card">
+                <img src="images/news1.jpg" alt="Новина 1">
+                <div class="news-body">
+                    <span class="news-date">01.12.2026</span>
+                    <h3>Студенти кафедри КІТ перемогли на регіональному хакатоні</h3>
+                    <p>Команда третього курсу представила веб-платформу для оптимізації навчального розкладу та здобула перше місце.</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <img src="images/news2.jpg" alt="Новина 2">
+                <div class="news-body">
+                    <span class="news-date">28.11.2026</span>
+                    <h3>Відкрита лекція від ІТ-компанії з веб-розробки</h3>
+                    <p>Запрошені розробники розповіли про сучасні підходи до верстки, адаптивний дизайн та роботу з GitHub.</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <img src="images/news3.jpg" alt="Новина 3">
+                <div class="news-body">
+                    <span class="news-date">25.11.2026</span>
+                    <h3>Оновлення програмного забезпечення в аудиторії 305</h3>
+                    <p>На всіх робочих станціях встановлено актуальні версії Visual Studio Code, Git та засобів моделювання.</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <img src="images/news4.jpg" alt="Новина 4">
+                <div class="news-body">
+                    <span class="news-date">21.11.2026</span>
+                    <h3>Олімпіада з алгоритмічного програмування</h3>
+                    <p>Понад 40 студентів спеціальності випробували свої сили у розв’язанні задач із теорії алгоритмів.</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <img src="images/news5.jpg" alt="Новина 5">
+                <div class="news-body">
+                    <span class="news-date">18.11.2026</span>
+                    <h3>Захист курсових проєктів із баз даних</h3>
+                    <p>Студенти продемонстрували розроблені реляційні бази даних та клієнтські застосунки для обліку інформації.</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <img src="images/news6.jpg" alt="Новина 6">
+                <div class="news-body">
+                    <span class="news-date">14.11.2026</span>
+                    <h3>День відкритих дверей ННІ ІТР</h3>
+                    <p>Абітурієнти ознайомилися з освітніми програмами кафедри та відвідали майстер-клас із робототехніки.</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <img src="images/news7.jpg" alt="Новина 7">
+                <div class="news-body">
+                    <span class="news-date">10.11.2026</span>
+                    <h3>Науковий гурток із машинного навчання розпочав роботу</h3>
+                    <p>Щотижня учасники розбирають задачі класифікації та кластеризації даних на Python у Google Colab.</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <img src="images/news8.jpg" alt="Новина 8">
+                <div class="news-body">
+                    <span class="news-date">05.11.2026</span>
+                    <h3>Участь викладачів у всеукраїнській ІТ-конференції</h3>
+                    <p>Представники кафедри презентували доповіді щодо впровадження хмарних технологій у навчальний процес.</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <img src="images/news9.jpg" alt="Новина 9">
+                <div class="news-body">
+                    <span class="news-date">01.11.2026</span>
+                    <h3>Набір на зимове стажування для студентів 3–4 курсів</h3>
+                    <p>Партнерські ІТ-компанії відкрили подачу заявок на практику за напрямами Frontend, Backend та QA.</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <img src="images/news10.jpg" alt="Новина 10">
+                <div class="news-body">
+                    <span class="news-date">27.10.2026</span>
+                    <h3>Запуск нового інформаційного порталу кафедри</h3>
+                    <p>Створено адаптивний веб-портал для швидкого доступу студентів до новин, галереї та контактів кафедри.</p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-md-4">
+                    <h5>Кафедра КІТ</h5>
+                    <p class="small">Національний університет «Полтавська політехніка імені Юрія Кондратюка». Інформаційний портал кафедри комп’ютерних інформаційних технологій.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Розділи порталу</h5>
+                    <a href="index.html">Головна сторінка</a>
+                    <a href="about.html">Про сайт</a>
+                    <a href="gallery.html">Галерея картинок</a>
+                    <a href="news.html">Новини</a>
+                    <a href="contacts.html">Контакти</a>
+                </div>
+                <div class="col-md-4">
+                    <h5>Контакти</h5>
+                    <p class="small mb-1">36011, м. Полтава, просп. Віталія Грицаєнка, 24</p>
+                    <p class="small mb-1">Телефон: +38 (0532) 56-16-04</p>
+                    <p class="small mb-0">E-mail: kit@nupp.edu.ua</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Кафедра КІТ — Полтавська політехніка. Виконав: студент групи Д3ТН Горбенко А.О.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
