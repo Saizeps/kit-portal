@@ -306,3 +306,14 @@ footer a:hover {
         font-size: 18px;
     }
 }
+
+/* Виправлення: стрілки слайдера на телефоні та меню на планшеті */
+@media (max-width: 768px) {
+    .slider-arrow { top: 25%; }
+}
+
+@media (min-width: 769px) and (max-width: 991.98px) {
+    .nav-menu { gap: 6px; }
+    .nav-menu a { white-space: nowrap; font-size: 13px; padding: 6px 9px; }
+    .logo-text p { font-size: 11px; }
+}
